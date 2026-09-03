@@ -11,7 +11,7 @@
 window.DASHBOARD_DATA = {
   profile: {
     name: "JohnTech",
-    lang: "JavaScript",
+    lang: "TypeScript",
   },
   sections: [
     {
